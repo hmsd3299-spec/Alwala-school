@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التسجيل في مدرسة الولاء - خطوات بسيطة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-school"></i>
+                <h1>مدرسة الولاء</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> عن المدرسة</a></li>
+                    <li><a href="admissions.html" class="active"><i class="fas fa-user-graduate"></i> التسجيل</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> الدخول</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <button id="loginBtn"><i class="fas fa-user-plus"></i> تسجيل جديد</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero admissions-hero">
+            <div class="container">
+                <h2>التسجيل في مدرسة الولاء</h2>
+                <p>خطوات بسيطة لتسجيل ابنك في مدرستنا</p>
+            </div>
+        </section>
+
+        <section class="admissions-steps">
+            <div class="container">
+                <h3>خطوات التسجيل</h3>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number"></div>
+                        <ol>
+                            <li><h4>تقديم الطلب:</h4></li>
+                            <p>املأ نموذج الطلب الإلكتروني عبر موقعنا أو زر مكتب التسجيل بالمدرسة</p>
+                            <li><h4>تقديم الوثائق</h4></li>
+                            <p>قدم نسخة من شهادة الميلاد، بطاقة الهوية، وشهادات سابقة (إن وجدت)</p>
+                            <li><h4>مقابلة القبول</h4></li>
+                            <p>يتم تحديد موعد مقابلة مع ولي الأمر وأبنه للتأكد من ملاءمة المستوى الدراسي</p>
+                            <li><h4>تأكيد القبول</h4></li>
+                            <p>بعد اجتياز المقابلة، سيتم إرسال رسالة تأكيد القبول عبر البريد الإلكتروني</p>
+                            <li><h4>سداد الرسوم</h4></li>
+                            <p>سداد الرسوم الدراسية عبر بوابة الدفع الإلكترونية أو في مكتب المالية</p>
+                            <li><h4>بدء الدراسة</h4></li>
+                            <p>استقبال دليل الطالب، وتحديد جدول الحصص، والبدء في العام الدراسي الجديد</p>
+                        
+                        </ol>
+                    </div>
+                        
+                        
+                    
+                </div>
+            </div>
+        </section><br>
+
+        <section class="admissions-requirements">
+            <div class="container">
+                <h2>متطلبات التسجيل</h2>
+                <div class="requirements-grid">
+                    <div class="requirement-item">
+                        <i class="fas fa-id-card fa-2x"></i>
+                        <h4>نسخة من بطاقة الهوية</h4>
+                        <p>لولي الأمر والطالب (إن كان لديه بطاقة هوية)</p>
+                    </div><br>
+                    <div class="requirement-item">
+                        <i class="fas fa-baby fa-2x"></i>
+                        <h4>شهادة الميلاد</h4>
+                        <p>أصل أو نسخة مصدقة من شهادة ميلاد الطالب</p>
+                    </div><br>
+                    <div class="requirement-item">
+                        <i class="fas fa-file-medical fa-2x"></i>
+                        <h4>سجل التطعيمات</h4>
+                        <p>سجل كامل بالتطعيمات المطلوبة حسب وزارة الصحة</p>
+                    </div><br>
+                    <div class="requirement-item">
+                        <i class="fas fa-file-alt fa-2x"></i>
+                        <h4>شهادات دراسية سابقة</h4>
+                        <p>للمراحل الدراسية العليا (ابتدائي، متوسط، ثانوي)</p>
+                    </div><br>
+                    <div class="requirement-item">
+                        <i class="fas fa-user-check fa-2x"></i>
+                        <h4>صورة شخصية</h4>
+                        <p>صورة حديثة بحجم 4×6 سم للطالب</p>
+                    </div><br>
+                    <div class="requirement-item">
+                        <i class="fas fa-home fa-2x"></i>
+                        <h4>إثبات السكن</h4>
+                        <p>فاتورة كهرباء أو ماء أو عقد إيجار يثبت مكان الإقامة</p>
+                    </div><br>
+                </div>
+            </div>
+        </section>
+
+        <section class="registration-form">
+            <div class="container">
+                <h3>نموذج التسجيل الإلكتروني</h3>
+                <div class="form-container">
+                    <form id="admissionForm">
+                        <div class="form-group">
+                            <label for="studentName">اسم الطالب الكامل</label>
+                            <input type="text" id="studentName" required>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="gender">الجنس</label>
+                            <select id="gender" required>
+                                <option value="">اختر الجنس</option>
+                                <option value="male">ذكر</option>
+                                <option value="female">أنثى</option>
+                            </select>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="birthDate">تاريخ الميلاد</label>
+                            <input type="date" id="birthDate" required>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="gradeLevel">المستوى الدراسي المطلوب</label>
+                            <select id="gradeLevel" required>
+                                <option value="">اختر المستوى</option>
+                                <option value="kindergarten">الروضة</option>
+                                <option value="grade1">الصف الأول الابتدائي</option>
+                                <option value="grade2">الصف الثاني الابتدائي</option>
+                                <option value="grade3">الصف الثالث الابتدائي</option>
+                                <option value="grade4">الصف الرابع الابتدائي</option>
+                                <option value="grade5">الصف الخامس الابتدائي</option>
+                                <option value="grade6">الصف السادس الابتدائي</option>
+                                <option value="grade7">السابع المتوسط</option>
+                                <option value="grade8">الثامن المتوسط</option>
+                                <option value="grade9">التاسع المتوسط</option>
+                                <option value="grade10">العاشر الثانوي</option>
+                                <option value="grade11">الحادي عشر الثانوي</option>
+                                <option value="grade12">الثاني عشر الثانوي</option>
+                            </select>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="parentName">اسم ولي الأمر الكامل</label>
+                            <input type="text" id="parentName" required>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="parentRelation">صلة القرابة</label>
+                            <select id="parentRelation" required>
+                                <option value="">اختر العلاقة</option>
+                                <option value="father">الأب</option>
+                                <option value="mother">الأم</option>
+                                <option value="guardian">الوصي</option>
+                            </select>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="parentEmail">البريد الإلكتروني</label>
+                            <input type="email" id="parentEmail" required>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="parentPhone">رقم الهاتف</label>
+                            <input type="tel" id="parentPhone" required>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="address">عنوان السكن</label>
+                            <textarea id="address" rows="6" cols="30" required></textarea>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="nationality">الجنسية</label>
+                            <input type="text" id="nationality" required>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="previousSchool">المدرسة السابقة</label>
+                            <input type="text" id="previousSchool">
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="specialNeeds">احتياجات خاصة (اختياري)</label>
+                            <textarea id="specialNeeds" rows="6" cols="30"></textarea>
+                        </div>
+                       
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="terms" required>
+                            <label for="terms">أوافق على الشروط والأحكام وسياسة الخصوصية</label>
+                        </div>
+                       
+                        <button type="submit" class="submit-btn">إرسال طلب التسجيل</button>
+                    </form>
+                </div>
+            </div>
+        </section><br>
+
+        <section class="admissions-timeline">
+            <div class="container">
+                <h3>مواعيد التسجيل</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">15 يوليو - 31 أغسطس</div><br>
+                        <div class="timeline-content">
+                            <h4>التسجيل المبكر</h4>
+                            <p>التسجيل المبكر للعام الدراسي الجديد مع خصم 10% على الرسوم الدراسية</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1 سبتمبر - 15 سبتمبر</div>
+                        <div class="timeline-content"><br>
+                            <h4>التسجيل العادي</h4>
+                            <p>التسجيل العادي للعام الدراسي الجديد</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1 أكتوبر - 15 نوفمبر</div><br>
+                        <div class="timeline-content">
+                            <h4>التسجيل المتأخر</h4>
+                            <p>التسجيل المتأخر مع رسوم إضافية وفقاً للشروط</p><br>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-school"></i>
+                    <h3>مدرسة الولاء</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدرسة</a></li>
+                        <li><a href="admissions.html">التسجيل</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>معلومات الاتصال</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> صنعاء، حي السلام، جوار جولةالمنعي</li>
+                        <li><i class="fas fa-phone"></i> 775152652</li>
+                        <li><i class="fas fa-envelope"></i> info@alwala-school.edu.ye</li>
+                        <li><i class="fas fa-clock"></i> من السبت إلى الاربعاء: 7:00 صباحاً - 1:00 مساءً</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مدرسة الولاء. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login/Register Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="enroll">تسجيل طالب جديد</button>
+                <button class="tab-btn" data-tab="login">تسجيل الدخول</button>
+            </div>
+           
+            <form id="enrollForm" class="tab-form active">
+                <h3>تسجيل طالب جديد</h3>
+                <div class="form-group">
+                    <label for="studentName">اسم الطالب الكامل</label>
+                    <input type="text" id="studentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentName">اسم ولي الأمر</label>
+                    <input type="text" id="parentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentEmail">بريد ولي الأمر الإلكتروني</label>
+                    <input type="email" id="parentEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentPhone">رقم هاتف ولي الأمر</label>
+                    <input type="tel" id="parentPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="gradeLevel">المستوى الدراسي</label>
+                    <select id="gradeLevel" required>
+                        <option value="">اختر المستوى</option>
+                        <option value="kindergarten">الروضة</option>
+                        <option value="grade1">الصف الأول الابتدائي</option>
+                        <option value="grade2">الصف الثاني الابتدائي</option>
+                        <option value="grade3">الصف الثالث الابتدائي</option>
+                        <option value="grade4">الصف الرابع الابتدائي</option>
+                        <option value="grade5">الصف الخامس الابتدائي</option>
+                        <option value="grade6">الصف السادس الابتدائي</option>
+                        <option value="grade7">السابع المتوسط</option>
+                        <option value="grade8">الثامن المتوسط</option>
+                        <option value="grade9">التاسع المتوسط</option>
+                        <option value="grade10">العاشر الثانوي</option>
+                        <option value="grade11">الحادي عشر الثانوي</option>
+                        <option value="grade12">الثاني عشر الثانوي</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="birthDate">تاريخ ميلاد الطالب</label>
+                    <input type="date" id="birthDate" required>
+                </div>
+                <button type="submit" class="submit-btn">إرسال طلب التسجيل</button>
+            </form>
+           
+            <form id="loginForm" class="tab-form">
+                <h3>تسجيل الدخول</h3>
+                <div class="form-group">
+                    <label for="loginEmail">البريد الإلكتروني</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">كلمة المرور</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="submit-btn">تسجيل الدخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

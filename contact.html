@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - مدرسة الولاء</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-school"></i>
+                <h1>مدرسة الولاء</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> عن المدرسة</a></li>
+                    <li><a href="admissions.html"><i class="fas fa-user-graduate"></i> التسجيل</a></li>
+                    <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> الدخول</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <button id="loginBtn"><i class="fas fa-user-plus"></i> تسجيل جديد</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero contact-hero">
+            <div class="container">
+                <h2>تواصل معنا</h2>
+                <p>للاستفسارات أو المساعدة في التسجيل، لا تتردد في التواصل معنا</p>
+            </div>
+        </section>
+
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt fa-3x"></i>
+                        <h3>العنوان</h3>
+                        <p>صنعاء، حي السلام، جوار جولة المنعي<br>ص.ب 12345، صنعاء 77573</p>
+                    </div><br>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt fa-3x"></i>
+                        <h3>الهاتف</h3>
+                        <p>772347754<br>01-654123</p>
+                    </div><br>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope fa-3x"></i>
+                        <h3>البريد الإلكتروني</h3>
+                        <p>info@alwala-school.edu.ye<br>admissions@alwala-school.edu.ye</p>
+                    </div><br>
+                    <div class="contact-item">
+                        <i class="fas fa-clock fa-3x"></i>
+                        <h3>ساعات العمل</h3>
+                        <p>السبت - الاربعاء: 7:00 صباحاً - 1:00 مساءً<br>الخميس والجمعة: إجازة</p>
+                    </div><br>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form">
+            <div class="container">
+                <h3>أرسل لنا رسالة</h3>
+                <div class="form-container">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل</label>
+                            <input type="text" id="name" required>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" required>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone">
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="subject">الموضوع</label>
+                            <select id="subject" required>
+                                <option value="">اختر الموضوع</option>
+                                <option value="admissions">التسجيل</option>
+                                <option value="inquiry">استفسار عام</option>
+                                <option value="complaint">شكوى</option>
+                                <option value="suggestion">اقتراح</option>
+                                <option value="other">آخر</option>
+                            </select>
+                        </div>
+                       
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" rows="6" cols="60" required ></textarea>
+                        </div>
+                       
+                        <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container">
+                <h3>موقعنا على الخريطة</h3>
+                <div class="map-placeholder">
+                    <p>خريطة الموقع ستظهر هنا عند التفعيل</p>
+                    <p>موقع مدرسة الولاء: صنعاء حي السلام ، جوار جولةالمنعي</p>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://maps.app.goo.gl/R8CKpNjHcihFZRGK9"
+                    width="100%"
+                    height="400"
+                    style="border: 0;"
+                    allowfullscreen=""
+                    loading="'lazy">
+                </iframe>
+                </div>
+            </div>
+        </section><br>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-school"></i>
+                    <h3>مدرسة الولاء</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدرسة</a></li>
+                        <li><a href="admissions.html">التسجيل</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>معلومات الاتصال</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> صنعاء حي السلام جوار جولة المنعي</li>
+                        <li><i class="fas fa-phone"></i> 775243635</li>
+                        <li><i class="fas fa-envelope"></i> info@alwala-school.edu.ye</li>
+                        <li><i class="fas fa-clock"></i> من السبت إلى الاربعاء: 7:00 صباحاً - 1:00 مساءً</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مدرسة الولاء. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login/Register Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="enroll">تسجيل طالب جديد</button>
+                <button class="tab-btn" data-tab="login">تسجيل الدخول</button>
+            </div>
+           
+            <form id="enrollForm" class="tab-form active">
+                <h3>تسجيل طالب جديد</h3>
+                <div class="form-group">
+                    <label for="studentName">اسم الطالب الكامل</label>
+                    <input type="text" id="studentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentName">اسم ولي الأمر</label>
+                    <input type="text" id="parentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentEmail">بريد ولي الأمر الإلكتروني</label>
+                    <input type="email" id="parentEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentPhone">رقم هاتف ولي الأمر</label>
+                    <input type="tel" id="parentPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="gradeLevel">المستوى الدراسي</label>
+                    <select id="gradeLevel" required>
+                        <option value="">اختر المستوى</option>
+                        <option value="kindergarten">الروضة</option>
+                        <option value="grade1">الصف الأول الابتدائي</option>
+                        <option value="grade2">الصف الثاني الابتدائي</option>
+                        <option value="grade3">الصف الثالث الابتدائي</option>
+                        <option value="grade4">الصف الرابع الابتدائي</option>
+                        <option value="grade5">الصف الخامس الابتدائي</option>
+                        <option value="grade6">الصف السادس الابتدائي</option>
+                        <option value="grade7">السابع المتوسط</option>
+                        <option value="grade8">الثامن المتوسط</option>
+                        <option value="grade9">التاسع المتوسط</option>
+                        <option value="grade10">العاشر الثانوي</option>
+                        <option value="grade11">الحادي عشر الثانوي</option>
+                        <option value="grade12">الثاني عشر الثانوي</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="birthDate">تاريخ ميلاد الطالب</label>
+                    <input type="date" id="birthDate" required>
+                </div>
+                <button type="submit" class="submit-btn">إرسال طلب التسجيل</button>
+            </form>
+           
+            <form id="loginForm" class="tab-form">
+                <h3>تسجيل الدخول</h3>
+                <div class="form-group">
+                    <label for="loginEmail">البريد الإلكتروني</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">كلمة المرور</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="submit-btn">تسجيل الدخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

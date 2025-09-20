@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرسة الولاء - تسجيل أبنائك</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-school"></i>
+                <h1>مدرسة الولاء</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> عن المدرسة</a></li>
+                    <li><a href="admissions.html"><i class="fas fa-user-graduate"></i> التسجيل</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> الدخول</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <button id="loginBtn"><i class="fas fa-user-plus"></i> تسجيل جديد</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="animated-hero">
+            <div class="container">
+                <h2>مرحباً بكم في مدرسة الولاء</h2>
+                <p>نقدم تعليماً متميزاً لأبنائنا من الروضة حتى الصف الثاني عشر</p>
+                <button class="cta-button" onclick="window.location.href='admissions.html'">سجل ابنك الآن</button>
+            </div>
+        </section>
+
+        <section class="features" id="why-choose-us">
+            <div class="container">
+                <h3>لماذا تختار مدرسة الأمل؟</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-chalkboard-teacher fa-3x"></i>
+                        <h4>طاقم تعليمي ممتاز</h4>
+                        <p>أساتذة مؤهلون وذوو خبرة في مجالهم، يهتمون بتنمية قدرات الطلاب</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-book-open fa-3x"></i>
+                        <h4>مناهج حديثة</h4>
+                        <p>مناهج تعليمية متطورة تجمع بين التكنولوجيا والتعليم التقليدي</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-child fa-3x"></i>
+                        <h4>بيئة آمنة</h4>
+                        <p>مرافق مدرسية مجهزة بأعلى معايير السلامة لضمان راحة الطالب</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-graduation-cap fa-3x"></i>
+                        <h4>نتائج متميزة</h4>
+                        <p>طلابنا يحققون نتائج ممتازة في الامتحانات الوطنية والدولية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h3>آراء أولياء الأمور</h3>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"مدرسة ممتازة! أبنائي يتعلمون هنا ليس فقط المواد الدراسية بل أيضاً القيم والأخلاق. شكرًا لمدرسة الأمل."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="man1.jpg" alt="أحمد محمد">
+                            <div>
+                                <h5>أحمد محمد</h5>
+                                <p>ولي أمر طالب في الصف الخامس</p>
+                            </div>
+                        </div>
+                    </div>
+                   
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"الاهتمام بالطالب فردياً هو ما يميز هذه المدرسة. ابني الذي كان خجولاً أصبح الآن يتحدث بثقة!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="man2.jpg" alt="علي خالد">
+                            <div>
+                                <h5> علي خالد</h5>
+                                <p>ولي أمر طالبة في الروضة</p>
+                            </div>
+                        </div>
+                    </div>
+                   
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"المرافق الحديثة والمختبرات العلمية جعلت تجربة التعلم ممتعة ومثيرة للاهتمام لأبنائي."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="man3.jpg" alt="محمد علي">
+                            <div>
+                                <h5>محمد علي</h5>
+                                <p>ولي أمر طالب في الصف الثامن</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h3>هل ترغب في تسجيل ابنك في مدرستنا؟</h3>
+                <p>ابدأ رحلة تعليمية متميزة لأبنائك اليوم مع نظام تسجيل إلكتروني سهل وسريع</p>
+                <button class="cta-button secondary" onclick="window.location.href='admissions.html'">ابدأ عملية التسجيل</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-school"></i>
+                    <h3>مدرسة الأمل</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدرسة</a></li>
+                        <li><a href="admissions.html">التسجيل</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>معلومات الاتصال</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> صنعاء، حي السلام جوار جولة المنعي</li>
+                        <li><i class="fas fa-phone"></i> 775652341</li>
+                        <li><i class="fas fa-envelope"></i> info@alwala-school.edu.ye</li>
+                        <li><i class="fas fa-clock"></i> من السبت إلى الاربعاء: 7:00 صباحاً - 1:00 مساءً</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مدرسة الولاء. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login/Register Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="enroll">تسجيل طالب جديد</button>
+                <button class="tab-btn" data-tab="login">تسجيل الدخول</button>
+            </div>
+           
+            <form id="enrollForm" class="tab-form active">
+                <h3>تسجيل طالب جديد</h3>
+                <div class="form-group">
+                    <label for="studentName">اسم الطالب الكامل</label>
+                    <input type="text" id="studentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentName">اسم ولي الأمر</label>
+                    <input type="text" id="parentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentEmail">بريد ولي الأمر الإلكتروني</label>
+                    <input type="email" id="parentEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentPhone">رقم هاتف ولي الأمر</label>
+                    <input type="tel" id="parentPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="gradeLevel">المستوى الدراسي</label>
+                    <select id="gradeLevel" required>
+                        <option value="">اختر المستوى</option>
+                        <option value="kindergarten">الروضة</option>
+                        <option value="grade1">الصف الأول الابتدائي</option>
+                        <option value="grade2">الصف الثاني الابتدائي</option>
+                        <option value="grade3">الصف الثالث الابتدائي</option>
+                        <option value="grade4">الصف الرابع الابتدائي</option>
+                        <option value="grade5">الصف الخامس الابتدائي</option>
+                        <option value="grade6">الصف السادس الابتدائي</option>
+                        <option value="grade7">السابع المتوسط</option>
+                        <option value="grade8">الثامن المتوسط</option>
+                        <option value="grade9">التاسع المتوسط</option>
+                        <option value="grade10">العاشر الثانوي</option>
+                        <option value="grade11">الحادي عشر الثانوي</option>
+                        <option value="grade12">الثاني عشر الثانوي</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="birthDate">تاريخ ميلاد الطالب</label>
+                    <input type="date" id="birthDate" required>
+                </div>
+                <button type="submit" class="submit-btn">إرسال طلب التسجيل</button>
+            </form>
+           
+            <form id="loginForm" class="tab-form">
+                <h3>تسجيل الدخول</h3>
+                <div class="form-group">
+                    <label for="loginEmail">البريد الإلكتروني</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">كلمة المرور</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="submit-btn">تسجيل الدخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

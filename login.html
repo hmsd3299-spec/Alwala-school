@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - مدرسة الولاء</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-school"></i>
+                <h1>مدرسة الولاء</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> عن المدرسة</a></li>
+                    <li><a href="admissions.html"><i class="fas fa-user-graduate"></i> التسجيل</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+                    <li><a href="login.html" class="active"><i class="fas fa-sign-in-alt"></i> الدخول</a></li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <button id="loginBtn"><i class="fas fa-user-plus"></i> تسجيل جديد</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero login-hero">
+            <div class="container">
+                <h2>تسجيل الدخول</h2>
+                <p>الوصول إلى حسابك لعرض معلومات ابنك وحالته الدراسية</p>
+            </div>
+        </section>
+
+        <section class="login-content">
+            <div class="container">
+                <div class="login-grid">
+                    <div class="login-form-container">
+                        <h3>حساب ولي الأمر</h3>
+                        <form id="loginForm">
+                            <div class="form-group">
+                                <label for="loginEmail">البريد الإلكتروني</label>
+                                <input type="email" id="loginEmail" required>
+                            </div>
+                           
+                            <div class="form-group">
+                                <label for="loginPassword">كلمة المرور</label>
+                                <input type="password" id="loginPassword" required>
+                            </div>
+                           
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="rememberMe">
+                                <label for="rememberMe">تذكرني</label>
+                            </div>
+                           
+                            <button type="submit" class="submit-btn">تسجيل الدخول</button>
+                        </form>
+                       
+                        <div class="login-options">
+                            <a href="#">نسيت كلمة المرور؟</a>
+                            <p>ليس لديك حساب؟ <a href="admissions.html">سجل الآن</a></p>
+                        </div>
+                    </div>
+                   
+                    <div class="login-info-container">
+                        <h3>مزايا الحساب</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> عرض تقارير الأداء الأكاديمي</li>
+                            <li><i class="fas fa-check-circle"></i> جدولة المواعيد مع المعلمين</li>
+                            <li><i class="fas fa-check-circle"></i> تحديثات فورية عن أنشطة المدرسة</li>
+                            <li><i class="fas fa-check-circle"></i> الدفع الإلكتروني للرسوم الدراسية</li>
+                            <li><i class="fas fa-check-circle"></i> التواصل المباشر مع إدارة المدرسة</li>
+                            <li><i class="fas fa-check-circle"></i> الوصول إلى الموارد التعليمية</li>
+                        </ul>
+                       
+                        <h3>كيفية إنشاء حساب</h3>
+                        <p>لإنشاء حساب، يجب عليك أولاً إكمال عملية التسجيل لابنك من خلال صفحة التسجيل. بعد التسجيل، سيصلك بريد إلكتروني يحتوي على بيانات حسابك.</p>
+                       
+                        <a href="admissions.html" class="cta-button">ابدأ التسجيل الآن</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-school"></i>
+                    <h3>مدرسة الأمل</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدرسة</a></li>
+                        <li><a href="admissions.html">التسجيل</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>معلومات الاتصال</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> صنعاء حس السلام، جوار جولةالمنعي</li>
+                        <li><i class="fas fa-phone"></i> 775151643</li>
+                        <li><i class="fas fa-envelope"></i> info@alwala-school.edu.ya</li>
+                        <li><i class="fas fa-clock"></i> من السبت إلى الاربعاء: 7:00 صباحاً - 1:00 مساءً</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مدرسة الولاء. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login/Register Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="enroll">تسجيل طالب جديد</button>
+                <button class="tab-btn" data-tab="login">تسجيل الدخول</button>
+            </div>
+           
+            <form id="enrollForm" class="tab-form active">
+                <h3>تسجيل طالب جديد</h3>
+                <div class="form-group">
+                    <label for="studentName">اسم الطالب الكامل</label>
+                    <input type="text" id="studentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentName">اسم ولي الأمر</label>
+                    <input type="text" id="parentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentEmail">بريد ولي الأمر الإلكتروني</label>
+                    <input type="email" id="parentEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="parentPhone">رقم هاتف ولي الأمر</label>
+                    <input type="tel" id="parentPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="gradeLevel">المستوى الدراسي</label>
+                    <select id="gradeLevel" required>
+                        <option value="">اختر المستوى</option>
+                        <option value="kindergarten">الروضة</option>
+                        <option value="grade1">الصف الأول الابتدائي</option>
+                        <option value="grade2">الصف الثاني الابتدائي</option>
+                        <option value="grade3">الصف الثالث الابتدائي</option>
+                        <option value="grade4">الصف الرابع الابتدائي</option>
+                        <option value="grade5">الصف الخامس الابتدائي</option>
+                        <option value="grade6">الصف السادس الابتدائي</option>
+                        <option value="grade7">السابع المتوسط</option>
+                        <option value="grade8">الثامن المتوسط</option>
+                        <option value="grade9">التاسع المتوسط</option>
+                        <option value="grade10">العاشر الثانوي</option>
+                        <option value="grade11">الحادي عشر الثانوي</option>
+                        <option value="grade12">الثاني عشر الثانوي</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="birthDate">تاريخ ميلاد الطالب</label>
+                    <input type="date" id="birthDate" required>
+                </div>
+                <button type="submit" class="submit-btn">إرسال طلب التسجيل</button>
+            </form>
+           
+            <form id="loginForm" class="tab-form">
+                <h3>تسجيل الدخول</h3>
+                <div class="form-group">
+                    <label for="loginEmail">البريد الإلكتروني</label>
+                    <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">كلمة المرور</label>
+                    <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="submit-btn">تسجيل الدخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
