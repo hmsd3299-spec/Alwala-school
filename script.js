@@ -220,4 +220,13 @@ document.addEventListener('DOMContentLoaded', function() {
         const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         return re.test(email);
     }
+
+    function checkMobile() {
+        if (window.innerWidth <= 768) {
+            document.body.classList.remove('mobile');
+        }
+    }
+   
+    window.addEventListener('load', checkMobile);
+    window.addEventListener('resize', checkMobile);
 });
